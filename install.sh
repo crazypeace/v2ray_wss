@@ -513,7 +513,7 @@ $domain
 }
 
 #设置单独的优选IP的域名, 配合 v2rayN-Reality-Hy2-v3.29.0.17
-#ip.$domain
+#cfip.$domain
 #{
 #    tls Y3JhenlwZWFjZQ@gmail.com
 #    encode gzip
@@ -538,6 +538,16 @@ $domain
 #            header_up Host {upstream_hostport}
 #        }
 #    }
+#}
+#显示来访IP
+#ip.$domain
+#{
+#    tls Y3JhenlwZWFjZQ@gmail.com
+#    encode gzip
+#
+#    header Content-Type text/plain
+#    templates
+#    respond "{{.RemoteIP}}"
 #}
 EOF
 
